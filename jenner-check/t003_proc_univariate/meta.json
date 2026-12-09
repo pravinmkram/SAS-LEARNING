@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_univariate",
+  "source_file": "SAS/PROC_UNIVARIATE.sas",
+  "source_blob_sha": "b992a922391d4b03a7b00325c19e4aecdaebb5c8",
+  "source_commit": "160972a931f1636f642b5ec667500e2260d5b67c",
+  "notes": "PROC UNIVARIATE tutorial: lines 24-116, before the ODS PDF block. No edits."
+}

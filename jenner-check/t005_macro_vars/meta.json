@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_vars",
+  "source_file": "SAS/MACROS/MACROS_3_VAR.sas",
+  "source_blob_sha": "add0298b63db496623044aca91f6670897f368a0",
+  "source_commit": "160972a931f1636f642b5ec667500e2260d5b67c",
+  "notes": "Macro variable tutorial: whole file. No edits."
+}

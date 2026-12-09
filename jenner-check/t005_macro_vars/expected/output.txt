@@ -1,0 +1,19 @@
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     1
+
+                                    Obs    Name       Sex    Age    Height    Weight
+
+                                     1     Bethany     F      14     63.8      105.0
+                                     2     George      M      14     65.5      115.0
+                                     3     Lily        F      14     62.0       97.5
+                                     4     Samuel      M      14     66.0      120.0
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     2
+
+                                    Obs    Name       Sex    Age    Height    Weight
+
+                                     1     Bethany     F      14     63.8      105.0
+                                     2     George      M      14     65.5      115.0
+                                     3     Lily        F      14     62.0       97.5
+                                     4     Samuel      M      14     66.0      120.0
+

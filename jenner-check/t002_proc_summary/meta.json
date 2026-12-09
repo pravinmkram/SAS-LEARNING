@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_summary",
+  "source_file": "SAS/PROC_SUMMARY.sas",
+  "source_blob_sha": "d488c25986b8d97a648e22c509ef3afde522d084",
+  "source_commit": "160972a931f1636f642b5ec667500e2260d5b67c",
+  "notes": "PROC SUMMARY tutorial: lines 26-147 (gains and fitness data steps with VAR/CLASS/OUTPUT examples). No edits."
+}

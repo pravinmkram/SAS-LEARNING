@@ -1,0 +1,245 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data a;
+5          input dept $ deptno m1 m2 m3;
+6          cards;
+13         ;
+14         run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.A has 6 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15
+16         /*simple transpose*/
+17         /*If dont give out statement it will create the output
+18         dataset as Data1*/
+19         proc transpose data=a;
+20         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.DATA1 has 4 observations and 7 variables.
+21
+22         /*tranpose dataset will send to output dataset as b*/
+23         proc transpose data=a out=b;
+24         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B has 4 observations and 7 variables.
+25
+26         proc transpose data=a out=b prefix=marks;
+27         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B has 4 observations and 7 variables.
+28
+29         /*It will transpose the data and dept variable convert
+30         as variables*/
+31         proc transpose data=a out=b2;
+32         id dept;
+33         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B2 has 4 observations and 7 variables.
+34
+35         /*It will transpose the deptno data*/
+36         proc transpose data=a out=b3;
+37         var deptno;
+38         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B3 has 1 observations and 7 variables.
+39
+40         proc transpose data=a out=b4;
+41         var deptno m1;
+42         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B4 has 2 observations and 7 variables.
+43
+44         proc transpose data=a out=b4;
+45         var deptno m1 m2 m3;
+46         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B4 has 4 observations and 7 variables.
+47
+48         /*IT will transpose both numeric and char*/
+49         proc transpose data=a out=b4;
+50         var dept deptno m1 m2 m3;
+51         run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B4 has 5 observations and 7 variables.
+52
+53
+54         /*Example 2*/
+55         data list;
+56            input city $15. month $15. temp;
+57            cards;
+80         ;
+81         run;
+NOTE: DATA WORK.LIST
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: The data set WORK.LIST has 22 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+82
+83         /* Sort the data by CITY. */
+84         proc sort data=list;
+85            by city;
+86         run;
+NOTE: PROC SORT data=WORK.LIST
+
+NOTE: There were 22 observations read from the data set WORK.LIST.
+NOTE: The data set WORK.LIST has 22 observations and 3 variables.
+NOTE: PROC SORT statement used.
+87
+88         /*Transpose the data set by CITY. Name the transposed  */
+89         /*variables from the values of the ID variable, MONTH. */
+90
+91         proc transpose data=list out=listtran;
+92            by city;
+93            id month;
+94         run;
+NOTE: PROC TRANSPOSE data=WORK.LIST
+
+NOTE: The data set WORK.LISTTRAN has 11 observations and 8 variables.
+95
+96         proc print data=listtran;
+97         run;
+NOTE: PROC PRINT data=WORK.LISTTRAN
+
+
+NOTE: There were 11 observations read from the data set WORK.LISTTRAN.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+98
+99         /*EXAMPLE 3*/
+100
+101        data a1;
+102        input subject $ drug $ exercise $ response response1;
+103           cards;
+115        ;
+116        run;
+NOTE: DATA WORK.A1
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: The data set WORK.A1 has 11 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        proc sort data=a1;
+119           by subject drug;
+120        run;
+NOTE: PROC SORT data=WORK.A1
+
+NOTE: There were 11 observations read from the data set WORK.A1.
+NOTE: The data set WORK.A1 has 11 observations and 5 variables.
+NOTE: PROC SORT statement used.
+121
+122        /*IT will transpose the all numeric variables data*/
+123        proc transpose data=a1 out=a2 name=respname;
+124           by subject drug;
+125           id exercise;
+126        run;
+NOTE: PROC TRANSPOSE data=WORK.A1
+
+NOTE: The data set WORK.A2 has 8 observations and 6 variables.
+127
+128        /*IT will transpose the only response variable data*/
+129         proc transpose data=a1 out=a21 name=respname;
+130           by subject drug;
+131           id exercise;
+132           var response;
+133        run;
+NOTE: PROC TRANSPOSE data=WORK.A1
+
+NOTE: The data set WORK.A21 has 4 observations and 6 variables.
+134
+135        /*then compare the a2 & a21 datasets*/
+136
+137        proc sort data=a21; by subject respname;run;
+NOTE: PROC SORT data=WORK.A21
+
+NOTE: There were 4 observations read from the data set WORK.A21.
+NOTE: The data set WORK.A21 has 4 observations and 6 variables.
+NOTE: PROC SORT statement used.
+138
+139        proc transpose data=a21 out=a4 name=exercise;
+140           by subject respname;
+141           id drug;
+142           var light medium heavy;
+143        run;
+NOTE: PROC TRANSPOSE data=WORK.A21
+
+NOTE: The data set WORK.A4 has 6 observations and 5 variables.
+144
+145        /*EXAMPLE 4*/
+146        data a;
+147        input team $ dept time score;
+148        cards;
+155        ;
+156        run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.A has 6 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+157
+158        proc transpose data=a out=b;
+159        by team dept;
+160        /*var score;*/
+161        run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B has 6 observations and 5 variables.
+162
+163        proc transpose data=a out=b1;
+164        by team dept;
+165        var score;
+166        run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.B1 has 3 observations and 5 variables.
+167
+168        proc transpose data=a out=c1;
+169        by team ;
+170        copy time score;
+171        var score;
+172        run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.C1 has 6 observations and 10 variables.
+173
+174        proc transpose data=a out=d prefix=new;
+175        by team dept;
+176        copy time score;
+177        var score;
+178        run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.D has 6 observations and 7 variables.
+179
+180        proc transpose data=a out=d prefix=new;
+181        by team dept;
+182        copy time score;
+183        var time score;
+184        run;
+NOTE: PROC TRANSPOSE data=WORK.A
+
+NOTE: The data set WORK.D has 6 observations and 7 variables.

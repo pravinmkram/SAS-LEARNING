@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T11:21:21.720741Z",
+  "_captured_run_id": "r_666441c753d84f349d6f9ce18f72113d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 4 observations read from the data set SASHELP.CLASS.",
+    "NOTE: The data set WORK.NEW has 4 observations and 5 variables.",
+    "NOTE: There were 4 observations read from the data set WORK.NEW.",
+    "NOTE: The data set WORK.NEW_2 has 4 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

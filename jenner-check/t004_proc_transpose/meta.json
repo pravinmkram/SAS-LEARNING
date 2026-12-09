@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_transpose",
+  "source_file": "SAS/PROC_TRANSPOSE.sas",
+  "source_blob_sha": "f68f08b280af37944f6b8bdbf2d502f186a82aba",
+  "source_commit": "160972a931f1636f642b5ec667500e2260d5b67c",
+  "notes": "PROC TRANSPOSE tutorial: lines 38-218 from the first data step. No edits."
+}

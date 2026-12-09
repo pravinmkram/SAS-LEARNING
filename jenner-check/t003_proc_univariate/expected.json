@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T11:21:16.855763Z",
+  "_captured_run_id": "r_c17c9aab97bc45dd81ac6745ac01cfe1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.GAINS has 38 observations and 6 variables.",
+    "NOTE: The data set WORK.NEW has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.STRENGTHSTATS has 1 observations and 8 variables.",
+    "NOTE: There were 38 observations read from the data set WORK.GAINS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
