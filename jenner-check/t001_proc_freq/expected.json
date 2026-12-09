@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-09T11:21:14.658201Z",
+  "_captured_run_id": "r_bb8508beae2c489ebc7814ee4b08c813",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RAW has 11 observations and 6 variables.",
+    "NOTE: There were 11 observations read from the data set WORK.RAW.",
+    "NOTE: The data set WORK.RAW2 has 11 observations and 6 variables.",
+    "NOTE: The data set WORK.FREQ_1 has 4 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

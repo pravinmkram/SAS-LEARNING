@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_freq",
+  "source_file": "SAS/PROC_FREQ.sas",
+  "source_blob_sha": "938616be7f837233d9a9cd3de9460e9ff119120f",
+  "source_commit": "160972a931f1636f642b5ec667500e2260d5b67c",
+  "notes": "PROC FREQ tutorial: lines 22-100 (sales data step through the WEIGHT/BY examples); the ODS PDF block to a local drive and later plot sections are omitted. No edits to the code."
+}

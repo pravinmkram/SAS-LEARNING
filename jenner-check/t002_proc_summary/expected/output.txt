@@ -1,0 +1,127 @@
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     1
+
+                                                 The SUMMARY Procedure
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     -----------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     2
+
+                                                 The SUMMARY Procedure
+
+                                                Analysis Variable : age
+
+                           N            Mean         Std Dev         Minimum         Maximum
+                           -----------------------------------------------------------------
+                           7       5.4285714       0.5345225       5.0000000       6.0000000
+                           -----------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     3
+
+                                                 The SUMMARY Procedure
+
+                                                Analysis Variable : age
+
+                           N            Mean         Std Dev         Minimum         Maximum
+                           -----------------------------------------------------------------
+                           7       5.4285714       0.5345225       5.0000000       6.0000000
+                           -----------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     4
+
+                                                 The SUMMARY Procedure
+
+                                                Analysis Variable : age
+
+                                           N            Mean           Range
+                                           ---------------------------------
+                                           7       5.4285714       1.0000000
+                                           ---------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     5
+
+                                                 The SUMMARY Procedure
+
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     6
+
+                                                 The SUMMARY Procedure
+
+                                                Analysis Variable : age
+
+                                N
+                  team        Obs    N            Mean         Std Dev         Minimum         Maximum
+                  ------------------------------------------------------------------------------------
+                  blue          3    3       5.6666667       0.5773503       5.0000000       6.0000000
+
+                  red           3    2       5.5000000       0.7071068       5.0000000       6.0000000
+                  ------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     7
+
+                                                 The SUMMARY Procedure
+
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     8
+
+                                                 The SUMMARY Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     height      37      64.6324324       4.8829098      51.3000000      71.0000000
+                     weight      36      99.3277778      18.3971211      50.5000000     130.5000000
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     9
+
+                                                 The SUMMARY Procedure
+
+                                              Analysis Variable : height
+
+                               N
+                 sex         Obs     N            Mean         Std Dev         Minimum         Maximum
+                 -------------------------------------------------------------------------------------
+                 F            14    14      63.9642857       3.8509953      56.5000000      69.5000000
+
+                 M            24    23      65.0391304       5.4584996      51.3000000      71.0000000
+                 -------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026    10
+
+                                                 The SUMMARY Procedure
+
+                         N
+           sex         Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+           -------------------------------------------------------------------------------------------------
+           F            14    height      14      63.9642857       3.8509953      56.5000000      69.5000000
+                              weight      14      96.4357143      11.2918355      76.2000000     114.9000000
+
+           M            24    height      23      65.0391304       5.4584996      51.3000000      71.0000000
+                              weight      22     101.1681818      21.8181966      50.5000000     130.5000000
+           -------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026    11
+
+                                                 The SUMMARY Procedure
+
+                         N
+           sex         Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+           -------------------------------------------------------------------------------------------------
+           F            14    height      14      63.9642857       3.8509953      56.5000000      69.5000000
+                              weight      14      96.4357143      11.2918355      76.2000000     114.9000000
+
+           M            24    height      23      65.0391304       5.4584996      51.3000000      71.0000000
+                              weight      22     101.1681818      21.8181966      50.5000000     130.5000000
+           -------------------------------------------------------------------------------------------------
+

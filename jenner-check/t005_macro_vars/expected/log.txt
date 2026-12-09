@@ -1,0 +1,200 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*BASE SAS*/
+5          data new;
+6          set sashelp.class;
+7          where age = 14;
+8          run;
+NOTE: DATA WORK.NEW
+
+
+NOTE: There were 4 observations read from the data set SASHELP.CLASS.
+      WHERE age=14;
+NOTE: The data set WORK.NEW has 4 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+9
+10         proc sort data=new out=new_2;
+11         by name;
+12         run;
+NOTE: PROC SORT data=WORK.NEW
+
+NOTE: There were 4 observations read from the data set WORK.NEW.
+NOTE: The data set WORK.NEW_2 has 4 observations and 5 variables.
+NOTE: PROC SORT statement used.
+13
+14         proc print data=new_2;
+15         run;
+NOTE: PROC PRINT data=WORK.NEW_2
+
+
+NOTE: There were 4 observations read from the data set WORK.NEW_2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+16
+17         /*%let: Creates macro variables and assign a value*/
+18
+19         /*syntax: %let macrovarname = macro-var-value;*/
+20
+21         /*MACRO PROGRAM*/
+22         %let dsn = jm;
+23
+24         data &dsn.;
+25         set sashelp.class;
+26         where age=14;
+27         run;
+NOTE: DATA WORK.JM
+
+
+NOTE: There were 4 observations read from the data set SASHELP.CLASS.
+      WHERE age=14;
+NOTE: The data set WORK.JM has 4 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28
+29         proc sort data=&dsn. out=&dsn._2;
+30         by name;
+31         run;
+NOTE: PROC SORT data=WORK.JM
+
+NOTE: There were 4 observations read from the data set WORK.JM.
+NOTE: The data set WORK.JM_2 has 4 observations and 5 variables.
+NOTE: PROC SORT statement used.
+32
+33         proc print data=&dsn._2;
+34         run;
+NOTE: PROC PRINT data=WORK.JM_2
+
+
+NOTE: There were 4 observations read from the data set WORK.JM_2.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+35
+36
+37
+38         /*global & local macro variable*/
+39
+40         /*%global: macro variable is global. if it is defined opencode outside. A global macro*/
+41         /*variable is available during the execution of the entire sas session*/
+42         /*Syntax: %global a;*/
+43
+44         /*%local: if it is defined inside macro. it is available during the execution of */
+45         /*particular macro */
+46         /*Syntax: %local b;*/
+47
+48
+49         %let name1=niha;
+50
+51         %macro new;
+52         %let name1=swati;
+53         %put &name1.;
+54         %mend;
+55
+56         %put my name is &name1.;
+57
+58         %new;
+my name is niha
+swati
+59
+60         %put my name is &name1.;
+my name is swati
+61
+62
+63         /*example2*/
+64         %let x=10;
+65
+66         %macro new;
+67         %let x=20;
+68         %put &x.;
+69         %mend;
+70
+71         %put my values is &x.;
+72
+73
+74         %new;
+my values is 10
+20
+75
+76         %put my name is &x.;
+my name is 20
+77
+78
+79         /*LOCAL VARIABLE*/
+80         %let name2=alekya;
+81
+82         %macro new;
+83         %local name2;
+84         %let name2=bunti;
+85         %put &name2.;
+86         %mend;
+87
+88         %put my name is &name2.;
+89
+90         %new;
+my name is alekya
+bunti
+91
+92         %put my name is &name2.;
+my name is alekya
+93
+94         /*Example3*/
+95
+96         %let name3=lucky;
+97
+98         %macro new;
+99         %local name3;
+100        %let name3=vineela;
+101        %put &name3.;
+102        %mend;
+103
+104        %put my name is &name3.;
+105
+106        %new;
+my name is lucky
+vineela
+107
+108        %put my name is &name3.;
+my name is lucky
+109
+110        /*GLOBAL MACRI VARIABLE DEFINED*/
+111        /*example3*/
+112        %let name4=lucky;
+113
+114        %macro new1;
+115        %global name4;
+116        %let name4=enjoy;
+117        %put &name4.;
+118        %mend;
+119
+120        %put my name is &name4.;
+121
+122        %new1;
+my name is lucky
+enjoy
+123
+124        %put weekend &name4.;
+weekend enjoy
+125
+126        /*another example*/
+127        %let x=10;
+128
+129        %macro new_1;
+130        %global x;
+131        %let x=20;
+132        %put &x.;
+133        %mend;
+134
+135        %put my values is &x.;
+136
+137        %new_1;
+my values is 10
+20
+138
+139        %put my value is &x.;
+my value is 20

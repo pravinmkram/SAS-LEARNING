@@ -1,0 +1,421 @@
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                        Moments
+
+                            N                          37    Sum Weights                 37
+                            Mean               64.6324324    Sum Observations        2391.4
+                            Std Deviation      4.88290977    Variance            23.8428078
+                            Skewness           -0.8185906    Kurtosis            0.10719545
+                            Uncorrected SS      155420.34    Corrected SS        858.341081
+                            Coeff Variation    7.55489092    Std Error Mean      0.80274542
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     64.63243     Std Deviation            4.88291
+                                 Median   65.30000     Variance                23.84281
+                                 Mode     65.30000     Range                   19.70000
+                                                       Interquartile Range      6.50000
+
+     Note: The mode displayed is the smallest of 6 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  80.51423    Pr > |t|    <.0001
+                                    Sign           M      18.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     351.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        71.0
+                                                99%             71.0
+                                                95%             70.3
+                                                90%             70.0
+                                                75% Q3          69.0
+                                                50% Median      65.3
+                                                25% Q1          62.5
+                                                10%             57.3
+                                                5%              55.5
+                                                1%              51.3
+                                                0% Min          51.3
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             51.3        21      69.5        26
+                                             55.5        22      70.0        30
+                                             56.5         3      70.3        12
+                                             57.3        15      70.3        20
+                                             57.5        33      71.0         2
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     2.63    100.00
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                        Moments
+
+                            N                          36    Sum Weights                 36
+                            Mean               99.8833333    Sum Observations        3595.8
+                            Std Deviation      17.9759125    Variance            323.133429
+                            Skewness           -0.8387822    Kurtosis            1.10822754
+                            Uncorrected SS      370470.16    Corrected SS          11309.67
+                            Coeff Variation    17.9969088    Std Error Mean      2.99598541
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.8833     Std Deviation           17.97591
+                                 Median   102.5000     Variance               323.13343
+                                 Mode     102.5000     Range                   80.00000
+                                                       Interquartile Range     27.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.33906    Pr > |t|    <.0001
+                                    Sign           M        18    Pr >= |M|   <.0001
+                                    Signed Rank    S       333    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       130.5
+                                                99%            130.5
+                                                95%            128.0
+                                                90%            118.2
+                                                75% Q3         113.7
+                                                50% Median     102.5
+                                                25% Q1          86.7
+                                                10%             82.9
+                                                5%              53.5
+                                                1%              50.5
+                                                0% Min          50.5
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             50.5        21     118.0        30
+                                             53.5        22     118.2        38
+                                             77.0        23     122.5         1
+                                             82.9        24     128.0        31
+                                             84.0         3     130.5         2
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2     5.26    100.00
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     64.63243     Std Deviation            4.88291
+                                 Median   65.30000     Variance                23.84281
+                                 Mode     65.30000     Range                   19.70000
+                                                       Interquartile Range      6.50000
+
+     Note: The mode displayed is the smallest of 6 modes with a count of 2.
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        71.0
+                                                99%             71.0
+                                                95%             70.3
+                                                90%             70.0
+                                                75% Q3          69.0
+                                                50% Median      65.3
+                                                25% Q1          62.5
+                                                10%             57.3
+                                                5%              55.5
+                                                1%              51.3
+                                                0% Min          51.3
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.8833     Std Deviation           17.97591
+                                 Median   102.5000     Variance               323.13343
+                                 Mode     102.5000     Range                   80.00000
+                                                       Interquartile Range     27.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       130.5
+                                                99%            130.5
+                                                95%            128.0
+                                                90%            118.2
+                                                75% Q3         113.7
+                                                50% Median     102.5
+                                                25% Q1          86.7
+                                                10%             82.9
+                                                5%              53.5
+                                                1%              50.5
+                                                0% Min          50.5
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                     65.3        2
+                                                     66.5        2
+                                                     68.3        2
+                                                       69        2
+                                                     69.3        2
+                                                     70.3        2
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                     102.5        2
+                                                     102.9        2
+                                                      112        2
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     64.63243     Std Deviation            4.88291
+                                 Median   65.30000     Variance                23.84281
+                                 Mode     65.30000     Range                   19.70000
+                                                       Interquartile Range      6.50000
+
+     Note: The mode displayed is the smallest of 6 modes with a count of 2.
+
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                     65.3        2
+                                                     66.5        2
+                                                     68.3        2
+                                                       69        2
+                                                     69.3        2
+                                                     70.3        2
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        71.0
+                                                99%             71.0
+                                                95%             70.3
+                                                90%             70.0
+                                                75% Q3          69.0
+                                                50% Median      65.3
+                                                25% Q1          62.5
+                                                10%             57.3
+                                                5%              55.5
+                                                1%              51.3
+                                                0% Min          51.3
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      99.8833     Std Deviation           17.97591
+                                 Median   102.5000     Variance               323.13343
+                                 Mode     102.5000     Range                   80.00000
+                                                       Interquartile Range     27.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                                         Modes
+ 
+                                                     Mode    Count
+
+                                                     102.5        2
+                                                     102.9        2
+                                                      112        2
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       130.5
+                                                99%            130.5
+                                                95%            128.0
+                                                90%            118.2
+                                                75% Q3         113.7
+                                                50% Median     102.5
+                                                25% Q1          86.7
+                                                10%             82.9
+                                                5%              53.5
+                                                1%              50.5
+                                                0% Min          50.5
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   51.3  Joyce           21      69.5  Marie           26
+                                   55.5  Joyce           22      70.0  Philip          30
+                                   56.5  Alicia           3      70.3  Carlos          12
+                                   57.3  Jaime           15      70.3  Jean            20
+                                   57.5  Thomas          33      71.0  Alfred           2
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   50.5  Joyce           21     118.0  Philip          30
+                                   53.5  Joyce           22     118.2  William         38
+                                   77.0  Luc             23     122.5  Alfred           1
+                                   82.9  Luc             24     128.0  Robert          31
+                                   84.0  Alicia           3     130.5  Alfred           2
+
+
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     6
+
+                        sex=F
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   56.5  Alicia           1      65.3  Carol            8
+                                   59.8  Janet            9      66.5  Marie           11
+                                   60.5  Alicia           2      69.2  Bennett          6
+                                   61.3  Wakana          13      69.3  Benicia          4
+                                   62.5  Janet           10      69.5  Marie           12
+
+
+                        sex=F
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   84.0  Alicia           1     102.5  Carol            7
+                                   84.5  Janet            9     102.9  Wakana          14
+                                   86.5  Janet           10     105.4  Carol            8
+                                   86.9  Alicia           2     112.0  Marie           11
+                                   96.2  Bennett          5     114.9  Marie           12
+
+
+                        sex=M
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   51.3  Joyce           11      69.3  Luc             14
+                                   55.5  Joyce           12      70.0  Philip          18
+                                   57.3  Jaime            7      70.3  Carlos           4
+                                   57.5  Thomas          21      70.3  Jean            10
+                                   59.1  Thomas          22      71.0  Alfred           2
+
+
+                        sex=M
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                  Extreme Observations                   
+
+                                          Lowest                       Highest
+                                  Value  name           Obs     Value  name           Obs
+                               --------  --------  --------  --------  --------  --------
+                                   50.5  Joyce           11     118.0  Philip          18
+                                   53.5  Joyce           12     118.2  William         24
+                                   77.0  Luc             13     122.5  Alfred           1
+                                   82.9  Luc             14     128.0  Robert          19
+                                   85.0  Thomas          21     130.5  Alfred           2
+

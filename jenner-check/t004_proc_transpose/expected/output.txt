@@ -1,0 +1,19 @@
+                                                   The Jenner System             11:21 Wednesday, December 9, 2026     1
+
+                                                                                       JUNE_    JUNE_
+                                                                                         __       __
+                                                                                        ____     ____
+                  Obs    city           _NAME_    January    July    JUNE    August     ___2     __72
+
+                    1    Bismarck        temp        8.2     70.8      .        .        .        .
+                    2    Boston          temp         .      73.3    29.2       .        .        .
+                    3    Chicago         temp         .        .       .      71.1      2.9       .
+                    4    Duluth          temp        8.5     65.6      .        .        .        .
+                    5    Honolulu        temp         .        .       .      80.7       .       0.3
+                    6    Juneau          temp       23.5     55.7      .        .        .        .
+                    7    Los_Angeles     temp       54.5       .       .      69.5       .        .
+                    8    Miami           temp       67.2       .       .      82.9       .        .
+                    9    Phoenix         temp       51.2     91.2      .        .        .        .
+                   10    Raleigh         temp       40.5     77.5      .        .        .        .
+                   11    Wichita         temp       31.3     80.7      .        .        .        .
+

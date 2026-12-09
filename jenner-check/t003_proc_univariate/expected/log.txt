@@ -1,0 +1,81 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data gains;
+5              input name $ sex $ height  weight  school $  time;
+6          cards;
+45         ;
+46         run;
+NOTE: DATA WORK.GAINS
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: The data set WORK.GAINS has 38 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+47
+48         /*It will print the all the statistics*/
+49         proc univariate data=gains;
+50            var height weight;
+51         run;
+NOTE: PROC UNIVARIATE
+52
+53         ods select basicmeasures quantiles;
+54         proc univariate data=gains;
+55            var height weight;
+56         run;
+NOTE: PROC UNIVARIATE
+57
+58         ods select Modes;
+59         proc univariate data=gains mode;
+60            var height weight;
+61            run;
+NOTE: PROC UNIVARIATE
+62
+63         ods select basicmeasures quantiles modes;
+64         proc univariate data=gains mode;
+65            var height weight;
+66         run;
+NOTE: PROC UNIVARIATE
+67
+68         ods select ExtremeObs;
+69         proc univariate data=gains;
+70            var height weight;
+71            id name;
+72         run;
+NOTE: PROC UNIVARIATE
+73
+74         /*It wont' display the output*/
+75         /*it will create the new datasets with required statistics*/
+76         ods select ExtremeObs;
+77         proc univariate data=gains noprint;
+78            var height weight;
+79            id name;
+80         output out=new  mean=systolicMean DiastolicMean;
+81         output out=StrengthStats mean=heightMean weightMean std=heightstd weightstd
+82                   min=heightMin weightMin   max=heightmax weightMax;
+83         run;
+NOTE: PROC UNIVARIATE
+NOTE: The data set WORK.NEW has 1 observations and 2 variables.
+NOTE: The data set WORK.STRENGTHSTATS has 1 observations and 8 variables.
+84
+85         /*it will create the required statistics based on sex category*/
+86         ods select ExtremeObs;
+87         proc univariate data=gains;
+88         class sex;
+89            var height weight;
+90            id name;
+91         run;
+NOTE: PROC UNIVARIATE
+92
+93         proc sort data=	gains out=gains2;
+94         by school time;
+95         run;
+NOTE: PROC SORT data=WORK.GAINS
+
+NOTE: There were 38 observations read from the data set WORK.GAINS.
+NOTE: The data set WORK.GAINS2 has 38 observations and 6 variables.
+NOTE: PROC SORT statement used.
+96

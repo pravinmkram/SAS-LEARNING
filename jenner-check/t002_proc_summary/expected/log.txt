@@ -1,0 +1,121 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data gains;
+5             input name $  team $  age ;
+6             cards;
+15            ;
+16          run;
+NOTE: DATA WORK.GAINS
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.GAINS has 8 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17
+18         /* It will print only no.of observations*/
+19         proc summary data=gains print;
+20         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+21
+22         proc summary data=gains print ;
+23         var age;
+24         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+25
+26         /*In proc summary we need to write vat stmt otherwise it will give any statistics*/
+27         /*and create the new dataset as t with n mean max mis std*/
+28         proc summary data=gains print ;
+29         var age;
+30         output out=tt;
+31         run;
+NOTE: PROC SUMMARY
+NOTE: The data set WORK.TT has 5 observations and 4 variables.
+NOTE: PROC SUMMARY statement used.
+32
+33         /*RANGE: MAXImUM- MINiMUM VALUE*/
+34         proc summary data=gains n mean range print;
+35         var age;
+36         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+37
+38         /*It will print the count by teamwise without missing values*/
+39         proc summary data=gains print;
+40         class team;
+41         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+42
+43         /*It will print the statistice by teamwise without missing values*/
+44         proc summary data=gains print;
+45         class team;
+46         var age;
+47         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+48
+49         /*It will print the count by teamwise and includes missing values*/
+50         proc summary data=gains missing print;
+51         class team;
+52         run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+53
+54         /*example 2*/
+55         data gains;
+56             input name $ sex $ height  weight  school $  time;
+57         cards;
+96         ;
+97         run;
+NOTE: DATA WORK.GAINS
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: The data set WORK.GAINS has 38 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+98
+99         proc summary data=gains print;
+100        var height weight;
+101        run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+102
+103        /*calculate the statistics for height by sex wise*/
+104        proc summary data=gains print;
+105        var height;
+106        class sex;
+107        run;
+NOTE: PROC SUMMARY
+NOTE: PROC SUMMARY statement used.
+108
+109        /*calculate the statistics for height & weight by sex wise*/
+110        proc summary data=gains print;
+111        var height weight;
+112        class sex;
+113        output out=new;
+114        run;
+NOTE: PROC SUMMARY
+NOTE: The data set WORK.NEW has 15 observations and 6 variables.
+NOTE: PROC SUMMARY statement used.
+115
+116        /*calculate the statics for height & weight and create the new dataset with max & min values*/
+117        /*separate the statics based on sex variable*/
+118        proc summary data=gains print;
+119        var height weight;
+120        class sex;
+121        output out=new max=maxheight maxwieght min=minht minwt;
+122        run;
+NOTE: PROC SUMMARY
+NOTE: The data set WORK.NEW has 3 observations and 7 variables.
+NOTE: PROC SUMMARY statement used.
+123
+124        /*calculate the statics for height & weight and create the new dataset with max & min values*/
+125        /*separate the statistics based on sex variable*/
